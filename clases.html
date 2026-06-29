@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clases de MoveUp Gym — Funcional, Spinning, Yoga y más. Reservá tu lugar online.">
+  <meta name="keywords" content="clases gym, funcional, spinning, yoga, pilates, Santa Fe, MoveUp">
+  <meta name="author" content="Julieta Contursi, Verónica Cevallos">
+  <title>MoveUp Gym — Clases</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <span class="brand-accent">Move</span>Up
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMain"
+              aria-controls="navMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="clases.html">Clases</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reservas.html">Reservas</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HEADER SECCIÓN -->
+    <header class="bg-dark text-white py-5 text-center">
+      <div class="container">
+        <h1 class="fw-bold display-5">Nuestras Clases</h1>
+        <p class="lead text-secondary">Elegí la actividad que más te gusta y reservá tu lugar</p>
+      </div>
+    </header>
+
+    <!-- FILTRO ACORDEÓN -->
+    <section class="py-4 bg-light" aria-label="Filtros de clases">
+      <div class="container">
+        <div class="accordion" id="accordionFiltros">
+          <div class="accordion-item border-0 shadow-sm">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#collapseHorarios"
+                      aria-expanded="false" aria-controls="collapseHorarios">
+                Horarios disponibles
+              </button>
+            </h2>
+            <div id="collapseHorarios" class="accordion-collapse collapse" data-bs-parent="#accordionFiltros">
+              <div class="accordion-body">
+                <ul class="list-unstyled mb-0 row">
+                  <li class="col-6 col-md-3"><span class="badge bg-primary me-1">Mañana</span> 07:00 — 12:00 hs</li>
+                  <li class="col-6 col-md-3"><span class="badge bg-secondary me-1">Tarde</span> 14:00 — 18:00 hs</li>
+                  <li class="col-6 col-md-3"><span class="badge bg-dark me-1">Noche</span> 18:00 — 21:00 hs</li>
+                  <li class="col-6 col-md-3"><span class="badge bg-success me-1">Sábado</span> 09:00 — 12:00 hs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item border-0 shadow-sm mt-2">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#collapseInfo"
+                      aria-expanded="false" aria-controls="collapseInfo">
+                ¿Cómo reservar?
+              </button>
+            </h2>
+            <div id="collapseInfo" class="accordion-collapse collapse" data-bs-parent="#accordionFiltros">
+              <div class="accordion-body">
+                <ol class="mb-0">
+                  <li>Elegí la clase que querés en esta página.</li>
+                  <li>Hacé clic en <strong>Reservar lugar</strong>.</li>
+                  <li>Completá el formulario con tus datos y confirmá.</li>
+                  <li>Recibirás una confirmación con los detalles de tu clase.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRID DE CLASES -->
+    <section class="py-5" aria-labelledby="clases-titulo">
+      <div class="container">
+        <h2 id="clases-titulo" class="visually-hidden">Listado de clases</h2>
+        <div class="row g-4">
+
+          <article class="col-12 col-sm-6 col-lg-4">
+            <div class="clase-card h-100">
+              <img src="img/funcional.jpg" alt="Clase de entrenamiento funcional en MoveUp Gym"
+                   class="clase-card-img w-100" width="400" height="180">
+              <div class="p-3">
+                <h3 class="text-white fs-5 fw-bold mb-1">Funcional</h3>
+                <p class="text-secondary small mb-2">Lun / Mié / Vie — 08:00 hs</p>
+                <p class="text-secondary small mb-3">Entrenamiento de fuerza y resistencia con el peso corporal y elementos.</p>
+                <a href="reservas.html?clase=funcional" class="btn btn-primary w-100">Reservar lugar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4">
+            <div class="clase-card h-100">
+              <img src="img/spinning.jpg" alt="Clase de spinning en bicicletas fijas en MoveUp Gym"
+                   class="clase-card-img w-100" width="400" height="180">
+              <div class="p-3">
+                <h3 class="text-white fs-5 fw-bold mb-1">Spinning</h3>
+                <p class="text-secondary small mb-2">Mar / Jue — 19:00 hs</p>
+                <p class="text-secondary small mb-3">Cardio intenso en bicicleta fija con música y motivación grupal.</p>
+                <a href="reservas.html?clase=spinning" class="btn btn-primary w-100">Reservar lugar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4">
+            <div class="clase-card h-100">
+              <img src="img/yoga.jpg" alt="Clase de yoga y stretching en MoveUp Gym"
+                   class="clase-card-img w-100" width="400" height="180">
+              <div class="p-3">
+                <h3 class="text-white fs-5 fw-bold mb-1">Yoga</h3>
+                <p class="text-secondary small mb-2">Mié / Sáb — 10:00 hs</p>
+                <p class="text-secondary small mb-3">Flexibilidad, respiración y equilibrio. Apto para todos los niveles.</p>
+                <a href="reservas.html?clase=yoga" class="btn btn-primary w-100">Reservar lugar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4">
+            <div class="clase-card h-100">
+              <img src="img/pilates.jpg" alt="Clase de pilates en suelo en MoveUp Gym"
+                   class="clase-card-img w-100" width="400" height="180">
+              <div class="p-3">
+                <h3 class="text-white fs-5 fw-bold mb-1">Pilates</h3>
+                <p class="text-secondary small mb-2">Lun / Jue — 11:00 hs</p>
+                <p class="text-secondary small mb-3">Trabajo de core, postura y elongación en colchoneta.</p>
+                <a href="reservas.html?clase=pilates" class="btn btn-primary w-100">Reservar lugar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4">
+            <div class="clase-card h-100">
+              <img src="img/boxeo.jpg" alt="Clase de boxeo fitness en MoveUp Gym"
+                   class="clase-card-img w-100" width="400" height="180">
+              <div class="p-3">
+                <h3 class="text-white fs-5 fw-bold mb-1">Boxeo Fitness</h3>
+                <p class="text-secondary small mb-2">Mar / Vie — 20:00 hs</p>
+                <p class="text-secondary small mb-3">Técnica de boxeo combinada con cardio. Quemá calorías y aprendé defensa.</p>
+                <a href="reservas.html?clase=boxeo" class="btn btn-primary w-100">Reservar lugar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4">
+            <div class="clase-card h-100">
+              <img src="img/zumba.jpg" alt="Clase de zumba y baile en MoveUp Gym"
+                   class="clase-card-img w-100" width="400" height="180">
+              <div class="p-3">
+                <h3 class="text-white fs-5 fw-bold mb-1">Zumba</h3>
+                <p class="text-secondary small mb-2">Sáb — 11:00 hs</p>
+                <p class="text-secondary small mb-3">Ritmos latinos y coreografías divertidas. ¡Bailá y entrenate!</p>
+                <a href="reservas.html?clase=zumba" class="btn btn-primary w-100">Reservar lugar</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="text-secondary small mb-2">MoveUp Gym &copy; 2026 | moveupgym.com.ar</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#" class="btn btn-primary btn-sm rounded-pill px-3" aria-label="Instagram de MoveUp">Instagram</a>
+        <a href="#" class="btn btn-primary btn-sm rounded-pill px-3" aria-label="Facebook de MoveUp">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL CLASE -->
+  <div class="modal fade" id="modalClase" tabindex="-1" aria-labelledby="modalClaseLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h3 class="modal-title fs-5" id="modalClaseLabel">Clase seleccionada</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body text-center">
+          <p>Serás redirigido al formulario de reserva.</p>
+        </div>
+        <div class="modal-footer border-0 justify-content-center">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <a href="reservas.html" class="btn btn-primary">Ir a Reservas</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

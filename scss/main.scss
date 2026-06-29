@@ -1,0 +1,12 @@
+// =============================================
+// MoveUp Gym — Entry point SCSS
+// =============================================
+
+// 1. Variables personalizadas (antes de Bootstrap)
+@import 'variables';
+
+// 2. Bootstrap completo
+@import '../node_modules/bootstrap/scss/bootstrap';
+
+// 3. Estilos custom (después de Bootstrap para acceder a mixins/variables)
+@import 'custom';

@@ -1,0 +1,102 @@
+// =============================================
+// MoveUp Gym — Estilos personalizados
+// =============================================
+
+// Hero
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+              url('../img/hero-bg.jpg') center/cover no-repeat;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+
+  @include media-breakpoint-down(md) {
+    min-height: 320px;
+  }
+}
+
+// Sección planes
+.plan-card {
+  border: 2px solid $primary;
+  background: #fff3e0;
+  border-radius: $border-radius-pill;
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba($primary, 0.25);
+  }
+
+  &.selected {
+    background: $primary;
+    color: $white;
+
+    .plan-price,
+    .plan-name {
+      color: $white;
+    }
+  }
+}
+
+// Navbar brand
+.navbar-brand span.brand-accent {
+  color: $primary;
+}
+
+// Footer
+footer {
+  background: $dark;
+
+  a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+}
+
+// Cards de clases
+.clase-card {
+  background: #1a1a1a;
+  border: 1px solid $secondary;
+  border-radius: $border-radius;
+  overflow: hidden;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+
+  .clase-card-img {
+    height: 180px;
+    object-fit: cover;
+    background: $secondary;
+  }
+}
+
+// Formulario de reservas
+.reservas-section {
+  background: $light;
+  min-height: calc(100vh - 120px);
+}
+
+// Toast personalizado
+.toast-moveup {
+  border-left: 4px solid $primary;
+}
+
+// Mapa placeholder
+.map-placeholder {
+  background: #dddddd;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $border-radius;
+
+  @include media-breakpoint-down(sm) {
+    height: 200px;
+  }
+}

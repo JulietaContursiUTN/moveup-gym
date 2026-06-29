@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MoveUp Gym — Reservá tus clases online, elegí tu plan y entrená sin límites en Santa Fe.">
+  <meta name="keywords" content="gym, gimnasio, clases funcionales, reserva online, MoveUp, Santa Fe">
+  <meta name="author" content="Julieta Contursi, Verónica Cevallos">
+  <title>MoveUp Gym — Inicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <span class="brand-accent">Move</span>Up
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMain"
+              aria-controls="navMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="clases.html">Clases</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reservas.html">Reservas</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero text-white text-center" aria-label="Bienvenida">
+      <div class="container py-5">
+        <h1 class="display-4 fw-bold mb-3">Entrén sin límites</h1>
+        <p class="lead mb-4">Reservá tus clases online de forma fácil y administrá tu membresía</p>
+        <a href="reservas.html" class="btn btn-primary btn-lg px-5">Reservar Clase</a>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="py-5 bg-white" id="planes" aria-labelledby="planes-titulo">
+      <div class="container">
+        <h2 id="planes-titulo" class="text-center fw-bold mb-5">Planes disponibles</h2>
+        <div class="row justify-content-center g-4">
+
+          <article class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+            <div class="plan-card text-center p-4 w-100" style="max-width:260px;" data-plan="8">
+              <p class="plan-name fw-bold fs-5 mb-1">8 Clases</p>
+              <p class="plan-price text-secondary mb-3">$ 25.000</p>
+              <button class="btn btn-primary rounded-pill px-4 btn-seleccionar"
+                      data-bs-toggle="modal" data-bs-target="#modalPlan"
+                      data-plan="8" data-precio="25.000">
+                Seleccionar
+              </button>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+            <div class="plan-card text-center p-4 w-100" style="max-width:260px;" data-plan="12">
+              <p class="plan-name fw-bold fs-5 mb-1">12 Clases</p>
+              <p class="plan-price text-secondary mb-3">$ 35.000</p>
+              <button class="btn btn-primary rounded-pill px-4 btn-seleccionar"
+                      data-bs-toggle="modal" data-bs-target="#modalPlan"
+                      data-plan="12" data-precio="35.000">
+                Seleccionar
+              </button>
+            </div>
+          </article>
+
+          <article class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+            <div class="plan-card text-center p-4 w-100" style="max-width:260px;" data-plan="20">
+              <p class="plan-name fw-bold fs-5 mb-1">20 Clases</p>
+              <p class="plan-price text-secondary mb-3">$ 50.000</p>
+              <button class="btn btn-primary rounded-pill px-4 btn-seleccionar"
+                      data-bs-toggle="modal" data-bs-target="#modalPlan"
+                      data-plan="20" data-precio="50.000">
+                Seleccionar
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CAROUSEL TESTIMONIOS -->
+    <section class="py-5 bg-dark text-white" aria-labelledby="testimonios-titulo">
+      <div class="container">
+        <h2 id="testimonios-titulo" class="text-center mb-4">Lo que dicen nuestros socios</h2>
+        <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner text-center">
+            <div class="carousel-item active">
+              <blockquote class="blockquote px-5">
+                <p class="fs-5 fst-italic">"Desde que empecé en MoveUp no paro. Las clases son increíbles y reservar online me cambió la vida."</p>
+                <footer class="blockquote-footer text-warning mt-2">Lucía M.</footer>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <blockquote class="blockquote px-5">
+                <p class="fs-5 fst-italic">"El plan de 12 clases me viene perfecto. Puedo elegir el horario que más me conviene."</p>
+                <footer class="blockquote-footer text-warning mt-2">Tomás R.</footer>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <blockquote class="blockquote px-5">
+                <p class="fs-5 fst-italic">"Profesores top, equipamiento moderno y una app para gestionar todo. 10/10."</p>
+                <footer class="blockquote-footer text-warning mt-2">Carolina V.</footer>
+              </blockquote>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="prev" aria-label="Anterior">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="next" aria-label="Siguiente">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="py-5 bg-light" id="ubicacion" aria-labelledby="ubicacion-titulo">
+      <div class="container">
+        <h2 id="ubicacion-titulo" class="text-center fw-bold mb-4">Ubicación</h2>
+        <div class="map-placeholder rounded shadow-sm">
+          <div class="text-center text-muted">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="mb-2" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+            </svg>
+            <p class="fw-semibold mb-0">MoveUp Gym</p>
+            <p class="small">Av. Ejercicio 1234, Santa Fe</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary mt-2">
+              Ver en Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="text-secondary small mb-2">MoveUp Gym &copy; 2026 | moveupgym.com.ar</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#" class="btn btn-primary btn-sm rounded-pill px-3" aria-label="Instagram de MoveUp">Instagram</a>
+        <a href="#" class="btn btn-primary btn-sm rounded-pill px-3" aria-label="Facebook de MoveUp">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL PLAN -->
+  <div class="modal fade" id="modalPlan" tabindex="-1" aria-labelledby="modalPlanLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h3 class="modal-title fs-5" id="modalPlanLabel">Confirmar plan</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body text-center">
+          <p class="fs-5 mb-1">Seleccionaste el plan de <strong id="modalPlanClases"></strong> clases</p>
+          <p class="text-primary fw-bold fs-4">$ <span id="modalPlanPrecio"></span></p>
+          <p class="text-muted small">Serás redirigido al formulario de reserva para completar tu inscripción.</p>
+        </div>
+        <div class="modal-footer border-0 justify-content-center">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <a href="reservas.html" class="btn btn-primary" id="btnConfirmarPlan">Continuar a Reservas</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite" aria-atomic="true">
+    <div id="toastBienvenida" class="toast toast-moveup align-items-center" role="alert">
+      <div class="d-flex">
+        <div class="toast-body">
+          ¡Bienvenido a MoveUp! Explora nuestras clases y reserva tu lugar.
+        </div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+// =============================================
+// MoveUp Gym — Customización Bootstrap 5
+// =============================================
+
+// Tipografía
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+$font-family-sans-serif: 'Montserrat', sans-serif;
+$font-size-base: 1rem;
+
+// Paleta de colores
+$primary:   #FF6600;
+$dark:      #111111;
+$secondary: #333333;
+$light:     #F5F5F5;
+$white:     #FFFFFF;
+
+// Botones
+$btn-border-radius:     5px;
+$btn-padding-y:         0.6rem;
+$btn-padding-x:         1.4rem;
+$btn-font-weight:       700;
+
+// Navbar
+$navbar-dark-color:           rgba(255,255,255,0.8);
+$navbar-dark-hover-color:     $primary;
+$navbar-dark-active-color:    $white;
+
+// Cards
+$card-border-radius:    0.5rem;
+$card-bg:               #1a1a1a;
+$card-color:            $white;
+$card-border-color:     $secondary;
+
+// Border radius global
+$border-radius:         5px;
+$border-radius-pill:    50rem;
+
+// Grid breakpoints (default de Bootstrap, documentado)
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
